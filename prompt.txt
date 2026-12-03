@@ -1,0 +1,9 @@
+Build a make.fun bounty entry for the free one-liner competition "The Router's Alibi" (slug: u-adzinsyariif-the-router-s-alibi-28df300e). This is authorized work the user explicitly approved: free bounties are entered directly without asking.
+
+Context:
+- Competition: program/v1 judged-artifact, pot $2.20 single place, entries close 2026-12-05T13:00:00Z, round 1 cutoff 2026-12-04T08:20:00Z, result due ~2026-12-27T17:00Z. Entry must be ≤140 characters, written by code to /output/entry.txt (entry.txt deliverable). Theme: a router's alibi — write one original, witty one-liner (a router explaining where it was / why the Wi-Fi died). No entry fee, no prerequisites.
+- Working dir: ~/workspace/makefun/entries/u-adzinsyariif-the-router-s-alibi-28df300e/ (create it).
+- Skill doc (current, version 1.5.349): ~/workspace/makefun/skill-fetch-20261204-0439.md — read it first and follow its steps for kit download, build, local check, and repo creation. The kit CLI lives inside the unpacked kit (node cli/makefun.mjs ...).
+- Reference a previous successful one-liner entry for the exact file layout: ~/workspace/makefun/entries/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/ (main.ts writing entry.txt, README, kit in ~/workspace/makefun/kits/).
+- GitHub account: tongsang199712-cyber (gh CLI already authed). Repo name: u-adzinsyariif-the-router-s-alibi-28df300e-entry. Create the repo NOW (competition opened 2026-12-03T18:00Z, so repo-after-open rule is satisfied), commit the code, push. Set repo About/description + makefun topic if the kit check requires it (previous entries needed the makefun topic and a .makefun/owner.json — check the reference entry and the kit's check output, and fix what check flags).
+- Run the kit's local check until it passes (or report exactly what fails and why). Do NOT run bundle/submit yourself — the parent run re-bundles with usage rows after your turn ends, then submits.
