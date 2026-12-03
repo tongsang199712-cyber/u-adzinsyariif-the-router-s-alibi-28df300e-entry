@@ -16,7 +16,6 @@ const OUT_DIR = "/output";
 const OUT_FILE = path.join(OUT_DIR, "entry.txt");
 
 fs.mkdirSync(OUT_DIR, { recursive: true });
-fs.chmodSync(OUT_DIR, 0o755);
 fs.writeFileSync(OUT_FILE, LINE, { encoding: "utf8" });
 fs.chmodSync(OUT_FILE, 0o644);
 
